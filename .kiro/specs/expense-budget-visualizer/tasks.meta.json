@@ -1,0 +1,288 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create project file structure and static HTML skeleton": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999924318
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999931602
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999993173
+      }
+    ],
+    "2.1 Define storage constants, state variables, and `loadData()` / `saveData()` / `saveCats()`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999924488
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999998860
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000063634
+      }
+    ],
+    "3.1 Implement `populateCatSelect()`, `updateBalance()`, and `renderList()`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925352
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000077042
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000136974
+      }
+    ],
+    "3.2 Initialise Chart.js and implement `updateChart()`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925473
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000142845
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000235138
+      }
+    ],
+    "3.3 Implement the top-level `render()` orchestrator": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925535
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000148246
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000245843
+      }
+    ],
+    "4.1 Add submit handler for `#expense-form`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925578
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000257258
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000546900
+      }
+    ],
+    "4.2 Add delegated click handler on `#transaction-list` for `.delete-btn`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925634
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000267916
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000554163
+      }
+    ],
+    "4.3 Add submit handler for `#category-form`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925703
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000273428
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000559949
+      }
+    ],
+    "4.4 Add change handler for `#sort-select`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925750
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000279462
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000566930
+      }
+    ],
+    "4.5 Add click handler for the theme-toggle button": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925798
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000285551
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000578080
+      }
+    ],
+    "5. Checkpoint — verify core functionality": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925854
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000584044
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000617438
+      }
+    ],
+    "6.1 Define CSS custom properties and base styles": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925898
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000623249
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000668087
+      }
+    ],
+    "6.2 Style the layout and components": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999925962
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000673604
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000795846
+      }
+    ],
+    "7. Add descriptive section comments and validate cross-browser compatibility": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999926006
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000801695
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000845806
+      }
+    ],
+    "8. Final checkpoint — full manual regression": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1796999926044
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000851642
+      },
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000975317
+      }
+    ],
+    "2. Implement data layer in `js/app.js`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000063715
+      }
+    ],
+    "3. Implement rendering functions in `js/app.js`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000245925
+      }
+    ],
+    "4. Implement event handlers in `js/app.js`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000578140
+      }
+    ],
+    "6. Write CSS in `css/style.css`": [
+      {
+        "executionId": "8bdb57a9-9091-4cbd-a68a-18006b10a8dc",
+        "chatSessionId": "sess_24c52f25-4c85-457d-ad69-b9e6fb0aa420",
+        "timestamp": 1797000795911
+      }
+    ]
+  }
+}
